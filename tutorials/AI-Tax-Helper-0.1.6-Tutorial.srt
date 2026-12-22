@@ -1,0 +1,179 @@
+1
+00:00:00,300 --> 00:00:02,034
+Welcome to AI Tax Helper.
+
+2
+00:00:02,034 --> 00:00:03,906
+This is your practice desk.
+
+3
+00:00:03,906 --> 00:00:09,800
+If you’re new here, open Help and guides for a quick tour of the available workflows.
+
+4
+00:00:11,008 --> 00:00:13,423
+Let’s start with an income tax file.
+
+5
+00:00:13,423 --> 00:00:16,778
+Choose File I T R, then choose an existing client.
+
+6
+00:00:16,778 --> 00:00:19,797
+Here we’re using a fictional salaried client.
+
+7
+00:00:19,797 --> 00:00:23,487
+Check the financial year and assessment year carefully.
+
+8
+00:00:23,487 --> 00:00:30,933
+The app initially shows the current period, so we’ll select the earlier year where our source document belongs.
+
+9
+00:00:32,133 --> 00:00:33,349
+Continue to documents.
+
+10
+00:00:33,349 --> 00:00:36,168
+Here’s the Form sixteen for this client and period.
+
+11
+00:00:36,168 --> 00:00:40,203
+Open the document audit to see its extraction status and review warnings.
+
+12
+00:00:40,203 --> 00:00:44,404
+The PDF overlay lets us compare the original text with the detected details.
+
+13
+00:00:44,404 --> 00:00:50,374
+In this example, the audit picked up the employer as the party, even though the employee matches the client.
+
+14
+00:00:50,374 --> 00:00:52,419
+Treat that warning as a review point.
+
+15
+00:00:52,419 --> 00:00:55,127
+Creating draft facts is a local preparation step.
+
+16
+00:00:55,127 --> 00:00:58,333
+Check the underlying evidence before relying on any draft.
+
+17
+00:00:59,550 --> 00:01:03,320
+For a self-employed client, the same starting point applies.
+
+18
+00:01:03,320 --> 00:01:07,342
+Select the client and the correct year, then inspect the source.
+
+19
+00:01:07,342 --> 00:01:10,987
+This example has a deliberately mismatched tax identifier.
+
+20
+00:01:10,987 --> 00:01:16,266
+The app also says this source has no supported tax-computation evidence for a draft.
+
+21
+00:01:16,266 --> 00:01:20,539
+That’s a good place to stop and obtain the right supporting records.
+
+22
+00:01:20,539 --> 00:01:24,121
+A completed document status means the file was processed.
+
+23
+00:01:24,121 --> 00:01:27,200
+It doesn’t mean the figures are ready for filing.
+
+24
+00:01:28,425 --> 00:01:31,534
+Back in File I T R, choose Review and prepare.
+
+25
+00:01:31,534 --> 00:01:35,927
+The summary shows what’s still open and points to Filing Control.
+
+26
+00:01:35,927 --> 00:01:38,698
+Open it for the selected client and year.
+
+27
+00:01:38,698 --> 00:01:44,511
+We’ve created a local control record, and there are still two requirements to resolve.
+
+28
+00:01:44,511 --> 00:01:47,417
+Check those before preparing a filing pack.
+
+29
+00:01:47,417 --> 00:01:51,675
+The official portal handoff and verification happen separately.
+
+30
+00:01:52,883 --> 00:01:54,451
+Now let’s switch to G S T.
+
+31
+00:01:54,451 --> 00:02:01,021
+Open Reconcile, choose the client, and select the quarter containing the G S T R two B and purchase register.
+
+32
+00:02:01,021 --> 00:02:02,167
+Run reconciliation.
+
+33
+00:02:02,167 --> 00:02:06,507
+The summary shows the available credit and the amounts missing in books.
+
+34
+00:02:06,507 --> 00:02:11,209
+Scroll through the mismatch desk to compare each invoice with its counterpart.
+
+35
+00:02:11,209 --> 00:02:15,308
+You can enable review actions and record a vendor follow-up locally.
+
+36
+00:02:15,308 --> 00:02:17,780
+This records the action in the work file.
+
+37
+00:02:17,780 --> 00:02:20,733
+It doesn’t contact the vendor or submit a return.
+
+38
+00:02:21,967 --> 00:02:26,126
+Help and guides also covers documents, research, and backups.
+
+39
+00:02:26,126 --> 00:02:31,717
+Pick a topic to see the steps, then use the button to open the relevant workspace.
+
+40
+00:02:32,925 --> 00:02:37,140
+In Research, search for a public topic such as section eighty C.
+
+41
+00:02:37,140 --> 00:02:43,066
+Here the reviewed source catalog isn’t configured, so the search can’t establish coverage.
+
+42
+00:02:43,066 --> 00:02:46,425
+Check the original authority before using a result.
+
+43
+00:02:46,425 --> 00:02:49,652
+For backups, use Settings, then Data and Backups.
+
+44
+00:02:49,652 --> 00:02:53,471
+Keep exports secure and review restore warnings carefully.
+
+45
+00:02:53,471 --> 00:02:57,225
+Official filing and verification still happen separately.
