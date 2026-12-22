@@ -1,20 +1,20 @@
-# AI Tax Helper Windows Downloads
+# AI Tax Helper for Windows
 
-## Version 0.1.7
+## Windows 0.1.8 unsigned pilot
 
-[Download the Windows unsigned pilot release](https://github.com/meharajM/ai-tax-helper-windows/releases/tag/v0.1.7)
+Choose the installer for your processor. Check **Settings > System > About > System type** in Windows.
 
-Choose one installer for your processor:
-
-| Windows system type | Installer |
+| Windows system type | Download |
 | --- | --- |
-| x64-based PC (Intel or AMD) | [Windows x64](https://github.com/meharajM/ai-tax-helper-windows/releases/download/v0.1.7/AI-Tax-Helper-0.1.7-Windows-x64-Intel-AMD-Setup.exe) |
-| ARM-based PC (ARM64) | [Windows ARM64](https://github.com/meharajM/ai-tax-helper-windows/releases/download/v0.1.7/AI-Tax-Helper-0.1.7-Windows-ARM64-Setup.exe) |
+| x64-based PC, Intel or AMD | [Windows x64 installer](https://github.com/meharajM/ai-tax-helper-windows/releases/download/v0.1.8/AI-Tax-Helper-0.1.8-Windows-x64-Intel-AMD-Setup.exe) |
+| ARM-based PC | [Windows ARM64 installer](https://github.com/meharajM/ai-tax-helper-windows/releases/download/v0.1.8/AI-Tax-Helper-0.1.8-Windows-ARM64-Setup.exe) |
 
-Find your system type in **Settings > System > About**.
+[Release notes and SHA-256 checksums](https://github.com/meharajM/ai-tax-helper-windows/releases/tag/v0.1.8)
 
-The x64 installer was tested on Windows 11. The ARM64 package was built and its architecture verified on disk, and still needs testing on ARM hardware.
+The x64 installer was installed and tested on Windows 11. ARM64 binaries were verified during packaging and still need testing on ARM hardware. The installers are unsigned and Windows may show a publisher warning.
 
-Both installers are unsigned pilot builds. Windows may show a publisher or SmartScreen warning. See the release for SHA-256 checksums and validation details. Back up your work file before upgrading or uninstalling. Version 0.1.7 retains the work file on uninstall. Older uninstallers can remove local data.
+Back up your work file in **Settings > Data & Backups** before upgrading. Close the app normally.
 
-[Watch the captioned ITR and GST walkthrough](https://meharajm.github.io/ai-tax-helper-windows/) uses the 0.1.6 app with fictional examples and AI-generated narration.
+## Tutorials
+
+[Watch the live 0.1.8 update and the full ITR and GST walkthrough](https://meharajm.github.io/ai-tax-helper-windows/). Videos use fictional examples and AI-generated narration, with captions available.
